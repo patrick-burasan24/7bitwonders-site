@@ -1,0 +1,14 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+__pycache__/
+*.pyc
+
+# MkDocs compiled output
+site/
+
+# OS / Editor artifacts
+.DS_Store
+.vscode/
+.idea/
