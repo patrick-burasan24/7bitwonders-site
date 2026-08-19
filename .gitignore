@@ -7,8 +7,11 @@ __pycache__/
 
 # MkDocs compiled output
 site/
+public/
 
 # OS / Editor artifacts
 .DS_Store
 .vscode/
 .idea/
+
+content-guide.md
